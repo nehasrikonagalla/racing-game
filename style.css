@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #1a1a1a, #333333, #0f0f0f, #444444);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: white;
+  text-align: center;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.start-screen, .end-screen {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  z-index: 10;
+}
+
+.hide {
+  display: none;
+}
+
+#gameArea {
+  width: 400px;
+  height: 600px;
+  background-color: #111;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+  border: 2px solid white;
+}
+
+.car, .enemy, .line, .finish {
+  position: absolute;
+  width: 50px;
+  height: 100px;
+}
+
+.car {
+  background: red;
+  z-index: 5;
+}
+
+.enemy {
+  background: yellow;
+}
+
+.line {
+  width: 5px;
+  height: 50px;
+  background: white;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.finish {
+  width: 100%;
+  height: 10px;
+  background: green;
+  top: -2000px;
+}
